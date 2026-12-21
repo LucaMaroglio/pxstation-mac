@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="docs/PxStationLogo.png" width="128" height="128" alt="PxStation Mac icon">
+    <img src="docs/PxStationLogo.png#gh-light-mode-only" height="200" width="200" alt="PxStation"/>
+    <img src="docs/PxStationLogo-Dark.png#gh-dark-mode-only" height="200" width="200" alt="PxStation"/>
 </p>
 
-<h1 align="center">PxStation Mac</h1>
+# PxStation Windows
 
-<p align="center">
+<p>
   A native macOS client for SPICE virtual machine consoles: Proxmox VE, QEMU/libvirt and oVirt.
 </p>
 
