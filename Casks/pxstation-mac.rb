@@ -10,7 +10,7 @@ cask "pxstation-mac" do
   url "https://github.com/LucaMaroglio/pxstation-mac/releases/download/#{version}/PxStation-Mac-#{version}.dmg"
   name "PxStation Mac"
   desc "Native SPICE remote display client for Proxmox VE and QEMU virtual machines"
-  homepage "https://github.com/LucaMaroglio/pxstation-mac"
+  homepage "https://lucamaroglio.github.io/PxStation-Site/"
 
   livecheck do
     url :url
