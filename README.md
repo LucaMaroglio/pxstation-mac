@@ -74,7 +74,7 @@ Update with `brew upgrade --cask pxstation-mac`.
 
 ### Download
 
-Download the latest `.dmg` from [Releases](https://github.com/LucaMaroglio/pxstation-mac/releases),
+Download the latest `.dmg` from [Releases](https://github.com/LucaMaroglio/PxStation-Mac/releases),
 open it and drag **PxStation Mac** to Applications.
 
 The app is ad-hoc signed and not notarized by Apple. Each release lists the DMG's SHA-256
@@ -90,8 +90,8 @@ in place, so the same one-time approval applies.
 Needs Xcode 26 or later (with the Metal Toolchain component).
 
 ```bash
-git clone https://github.com/LucaMaroglio/pxstation-mac.git
-cd pxstation-mac
+git clone https://github.com/LucaMaroglio/PxStation-Mac.git
+cd PxStation-Mac
 xcodebuild -project PxStation.xcodeproj -scheme PxStation -configuration Release \
   -derivedDataPath build build
 open "build/Build/Products/Release/PxStation Mac.app"
@@ -137,8 +137,8 @@ Changes in PxStation Mac:
 - Proxmox: the CA returned by the `spiceproxy` API is no longer unescaped twice.
 
 Sibling projects, with the same version numbers (0.3.1) and the same interface languages:
-[PxStation Linux](https://github.com/LucaMaroglio/pxstation-linux) (GTK and Qt, uses remote-viewer)
-and [PxStation Windows](https://github.com/LucaMaroglio/pxstation-win) (WinUI 3, native SPICE in C#).
+[PxStation Linux](https://github.com/LucaMaroglio/PxStation-Linux) (GTK and Qt, uses remote-viewer)
+and [PxStation Windows](https://github.com/LucaMaroglio/PxStation-Win) (WinUI 3, native SPICE in C#).
 
 ## License
 
